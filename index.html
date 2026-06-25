@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivia del Mundial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="trivia-container">
+        <h1>🏆 Trivia Mundialista 🏆</h1>
+        
+        <div id="loading" class="loading">Estado: Conectando a Supabase e intentando leer 'preguntas'...</div>
+
+        <div id="quiz-card" class="hidden">
+            <div class="progress-bar">
+                <span id="progress-text">Pregunta 1 de 5</span>
+            </div>
+            <h2 id="question-text">Aquí va la pregunta</h2>
+            <div id="options-container" class="options-grid"></div>
+            <button id="next-btn" class="btn hidden">Siguiente Pregunta</button>
+        </div>
+
+        <div id="result-card" class="hidden result-card">
+            <h2>¡Terminaste el juego!</h2>
+            <p id="score-text" style="font-size: 18px; margin-bottom: 20px;">Contestaste bien 0 de 5 preguntas.</p>
+            <button id="restart-btn" class="btn">Jugar de nuevo</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="conexion.js"></script>
+</body>
+</html>
